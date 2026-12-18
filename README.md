@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="mailto:mohamed.allagui@enstab.ucar.tn"><img src="https://img.shields.io/badge/Email-mohamed.allagui%40enstab.ucar.tn-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-Mohamed%20Allagui-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/mohamed-allagui-240730407/"><img src="https://img.shields.io/badge/LinkedIn-Mohamed%20Allagui-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="tel:+21658864703"><img src="https://img.shields.io/badge/Phone-%2B216%2058%20864%20703-25D366?style=flat&logo=phone&logoColor=white" alt="Phone"/></a>
   <img src="https://img.shields.io/badge/Location-Tunisia-E70013?style=flat&logo=googlemaps&logoColor=white" alt="Tunisia"/>
 </p>
@@ -171,7 +171,7 @@ Design and simulation of a 10 kg autonomous drone inspired by the EHang EH216-S.
 
 <p>
   <a href="mailto:mohamed.allagui@enstab.ucar.tn"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/mohamed-allagui-240730407/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="tel:+21658864703"><img src="https://img.shields.io/badge/%2B216%2058%20864%20703-25D366?style=for-the-badge&logo=phone&logoColor=white" alt="Phone"/></a>
 </p>
 
