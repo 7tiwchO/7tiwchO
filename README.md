@@ -74,7 +74,7 @@
 
 ## Featured projects
 
-### 🏭 [Industrial_Copilot](https://github.com/7tiwchO) — AI copilot for industrial safety
+### 🏭 [Industrial_Copilot](https://github.com/amalmch/Projet_gomycode-) — AI copilot for industrial safety
 `🏆 Thunders Engineering Excellence Award · GOMYCODE × NVIDIA Hackathon 2026` · Team of four
 
 A copilot that anticipates industrial risks, explains them and helps operators act before incidents happen.
