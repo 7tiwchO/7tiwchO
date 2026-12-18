@@ -83,7 +83,7 @@ A copilot that anticipates industrial risks, explains them and helps operators a
 - Explainable alerts with confidence levels and sources; human validation for every critical action
 - Stayed up through four AI-service failures during the competition, backed by **163 automated tests**
 
-### 🏢 [AUTOGEt](https://github.com/7tiwchO) — autonomous 8-agent company operating system
+### 🏢 [AUTOGEt](https://github.com/TLILI-SOULAYMEN/autoget) — autonomous 8-agent company operating system
 `AUTOCORP "Run a Company with Agents Only" Hackathon 2026` · Team project
 
 An offline-first, auditable platform that runs a simulated manufacturing company with eight agents (executive, growth, delivery, supply, finance, security, forecasting, tax).
@@ -102,11 +102,20 @@ A prescription-driven care platform with a mobile app and backend.
 - Pharmacy search by proximity with stock checks; English / French / Arabic with RTL layout; consent-based AI wellbeing companion with safety triage
 - **Stack:** Python · FastAPI · React Native · TypeScript · SQLAlchemy · Docker · n8n · pytest
 
-### 🏥 [Hospital Copilot Platform](https://github.com/7tiwchO/Hospitol-Copilot-platform) — AI hospital monitoring
+### 🏥 [Hospital Copilot Platform](https://github.com/7tiwchO/Hospital-Copilot-Platform) — AI hospital monitoring
 `2026` · Team project
 
 A monitoring platform combining a YOLO-based detection model, edge processing, a scenario simulator and a live staff dashboard, connected through defined service contracts.
 - **Stack:** Python · YOLO · computer vision · edge computing
+
+### 🩺 [DermAI](https://github.com/7tiwchO/dermai-platform) — skin cancer detection platform
+`2026`
+
+A full-stack medical web app for early skin cancer detection using deep learning.
+- **VGG16 transfer learning** model served with TensorFlow Lite inference
+- **FastAPI** backend with JWT authentication and SQLite; **Next.js 15 / React 19** frontend with Tailwind CSS
+- Containerised deployment with **Docker Compose**
+- **Stack:** Python · TensorFlow · FastAPI · Next.js · React · Tailwind CSS · Docker
 
 ### 🚁 Autonomous eVTOL drone prototype — academic project
 
